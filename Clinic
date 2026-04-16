@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Visiting Rotation Schedule</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Visiting Rotation Schedule</h1>
+    <p>Clinical Schedule by Week, Day, and Session</p>
+</header>
+
+<nav>
+    <button onclick="showWeek(1)">Week 1</button>
+    <button onclick="showWeek(2)">Week 2</button>
+    <button onclick="showWeek(3)">Week 3</button>
+    <button onclick="showWeek(4)">Week 4</button>
+    <button onclick="showWeek(5)">Week 5</button>
+</nav>
+
+<main>
+
+<section class="week active" id="week1">
+    <h2>Week One</h2>
+
+    <h3>Monday AM</h3>
+    <table>
+        <tr><th>Physician</th><th>Location</th></tr>
+        <tr><td>Dr. Luginbuhl</td><td>CC</td></tr>
+        <tr><td>Dr. Huntley</td><td>CH</td></tr>
+        <tr><td>Dr. Agarwal</td><td>CC</td></tr>
+        <tr><td>Dr. Heffelfinger</td><td>CC</td></tr>
+        <tr><td>Dr. Curry</td><td>CC</td></tr>
+    </table>
+
+    <h3>Monday PM</h3>
+    <table>
+        <tr><th>Physician</th><th>Location</th></tr>
+        <tr><td>Dr. Huntley</td><td>CC</td></tr>
+        <tr><td>Dr. Agarwal</td><td>CC</td></tr>
+        <tr><td>Dr. Shah</td><td>CC</td></tr>
+        <tr><td>Dr. Curry</td><td>CC</td></tr>
+    </table>
+
+    <h3>Tuesday AM</h3>
+    <table>
+        <tr><th>Physician</th><th>Location</th></tr>
+        <tr><td>Dr. Thal</td><td>CC</td></tr>
+        <tr><td>Dr. Toskala</td><td>CC</td></tr>
+        <tr><td>Dr. Nyquist</td><td>CC</td></tr>
+        <tr><td>Dr. Shah</td><td>CC</td></tr>
+        <tr><td>Dr. D. Rosen</td><td>CC</td></tr>
+        <tr><td>Dr. Willcox</td><td>CC</td></tr>
+    </table>
+
+    <h3>Wednesday AM</h3>
+    <table>
+        <tr><th>Physician</th><th>Location</th></tr>
+        <tr><td>Dr. Chiffer</td><td>CC</td></tr>
+    </table>
+
+    <h3>Wednesday PM</h3>
+    <table>
+        <tr><th>Physician</th><th>Location</th></tr>
+        <tr><td>Dr. Shah</td><td>CC</td></tr>
+    </table>
+
+    <h3>Thursday AM</h3>
+    <table>
+        <tr><th>Physician</th><th>Location</th></tr>
+        <tr><td>Dr. Luginbuhl</td><td>CC</td></tr>
+        <tr><td>Dr. Cognetti</td><td>CC</td></tr>
